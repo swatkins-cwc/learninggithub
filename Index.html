@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandy Watkins | Central Wyoming College</title>
+    <style>
+        :root {
+            --cwc-orange: #d44d28; /* Approx Rustler Orange */
+            --cwc-black: #1a1a1a;
+            --cwc-gray: #f4f4f4;
+            --text-color: #333;
+        }
+        body {
+            font-family: 'Open Sans', 'Segoe UI', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff;
+            color: var(--text-color);
+        }
+        header {
+            background-color: var(--cwc-black);
+            color: #fff;
+            padding: 1rem 0;
+            border-bottom: 5px solid var(--cwc-orange);
+        }
+        .container {
+            width: 90%;
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        .header-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .profile-container {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            gap: 40px;
+        }
+        .profile-sidebar {
+            flex: 1;
+            min-width: 250px;
+            background: var(--cwc-gray);
+            padding: 30px;
+            border-radius: 4px;
+            border-top: 4px solid var(--cwc-orange);
+        }
+        .profile-main {
+            flex: 2;
+            min-width: 300px;
+        }
+        .profile-img-placeholder {
+            width: 150px;
+            height: 150px;
+            background-color: #ddd;
+            border-radius: 50%;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #777;
+            font-weight: bold;
+        }
+        .contact-info h3 {
+            color: var(--cwc-orange);
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+        .contact-info p {
+            margin: 5px 0;
+            font-size: 0.95rem;
+        }
+        .contact-info a {
+            color: var(--cwc-orange);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        .section-title {
+            color: var(--cwc-orange);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            border-left: 5px solid var(--cwc-black);
+            padding-left: 15px;
+        }
+        p.bio {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        ul.course-list {
+            list-style-type: none;
+            padding: 0;
+        }
+        ul.course-list li {
+            background: var(--cwc-gray);
+            margin: 5px 0;
+            padding: 10px 15px;
+            border-left: 3px solid var(--cwc-orange);
+        }
+        footer {
+            background-color: var(--cwc-black);
+            color: #aaa;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 50px;
+            font-size: 0.8rem;
+        }
+        @media (max-width: 600px) {
+            .profile-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-content">
+        <h1>Central Wyoming College</h1>
+        <span>Faculty Profile</span>
+    </div>
+</header>
+
+<div class="container profile-container">
+    
+    <aside class="profile-sidebar">
+        <div class="profile-img-placeholder">
+            [Photo]
+        </div>
+        <h2>Sandy Watkins</h2>
+        <p><strong>Instructor</strong><br>Hospitality/Tourism Management</p>
+        
+        <div class="contact-info">
+            <h3>Contact Information</h3>
+            <p><strong>Email:</strong> <br><a href="mailto:swatkins@cwc.edu">swatkins@cwc.edu</a></p>
+            <p><strong>Phone:</strong> <br>(307) 855-2247</p>
+            <p><strong>Office:</strong> <br>Health and Science Center 141<br>Riverton Campus</p>
+            <p><strong>Department:</strong> <br>Business and Industry</p>
+        </div>
+    </aside>
+
+    <main class="profile-main">
+        <h2 class="section-title">Biography</h2>
+        <p class="bio">
+            Sandy Watkins serves as an Instructor for the Hospitality and Tourism Management program at Central Wyoming College. Based at the main campus in Riverton, she is dedicated to preparing students for dynamic careers in the hospitality industry.
+        </p>
+        <p class="bio">
+            Her instruction focuses on the practical application of management principles in hotel, restaurant, and tourism settings. The CWC Hospitality program is designed to provide students with mid-level management skills, critical thinking, and customer service excellence required for success in Wyoming's robust tourism sector.
+        </p>
+
+        <h2 class="section-title">Areas of Expertise</h2>
+        <ul class="course-list">
+            <li>Hospitality Management & Operations</li>
+            <li>Tourism Industry Trends</li>
+            <li>Customer Service Excellence</li>
+            <li>Hotel & Restaurant Administration</li>
+        </ul>
+
+        <h2 class="section-title">Quick Links</h2>
+        <p>
+            <a href="https://www.cwc.edu/hotelrestaurant/" style="color: var(--cwc-orange); text-decoration: none; font-weight: bold;">
+                &rarr; View Hotel & Restaurant Management Program
+            </a>
+        </p>
+    </main>
+
+</div>
+
+<footer>
+    <div class="container">
+        <p>&copy; 2026 Central Wyoming College | 2660 Peck Avenue, Riverton, WY 82501</p>
+    </div>
+</footer>
+
+<script>
+    // Simple script to log interaction for analytics (simulation)
+    document.addEventListener('DOMContentLoaded', () => {
+        console.log("Profile loaded for: Sandy Watkins");
+        const emailLink = document.querySelector('a[href^="mailto:"]');
+        if(emailLink) {
+            emailLink.addEventListener('click', () => {
+                console.log("User clicked to email instructor.");
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
